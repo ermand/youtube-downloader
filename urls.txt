@@ -1,0 +1,10 @@
+# YouTube URLs to download
+# Lines starting with # are comments and will be ignored
+# Put one YouTube URL per line
+
+# Example URLs (replace with your actual URLs):
+# https://www.youtube.com/watch?v=dQw4w9WgXcQ
+# https://www.youtube.com/watch?v=jNQXAC9IVRw
+# https://youtu.be/fJ9rUzIMcZQ
+
+# Add your YouTube URLs below:
